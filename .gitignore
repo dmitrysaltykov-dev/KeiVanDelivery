@@ -1,0 +1,78 @@
+# ===================================================
+# Unity 6 / Standard Unity Ignore
+# ===================================================
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Автогенерируемые файлы сборки и кэша
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Исключения для метаданных этих файлов
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Крэш-логи и системная инфа Unity
+sysinfo.txt
+crashlytics-build.properties
+
+# Бинарники и архивы сборок
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.zip
+
+# ===================================================
+# IDE и редакторы (Visual Studio / Rider / VS Code)
+# ===================================================
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+
+# ===================================================
+# ОС (Windows / macOS)
+# ===================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# ===================================================
+# Blender и 3D-исходники
+# ===================================================
+*.blend1
+*.blend2
+*.blend3
+*.spp
+*.sbsar
+
+# ===================================================
+# Локальные заметки и секреты
+# ===================================================
+*.txt.bak
+README_local.txt
+.env
